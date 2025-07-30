@@ -6,16 +6,16 @@
 /*   By: brfialho <brfialho@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 01:40:53 by brfialho          #+#    #+#             */
-/*   Updated: 2025/07/14 23:19:38 by brfialho         ###   ########.fr       */
+/*   Updated: 2025/07/29 21:31:42 by brfialho         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 char	*ft_strchr(const char *s, int c)
 {
 	while (*s)
-		if ((unsigned char)c == *s++)
+		if ((char)c == *s++)
 			return ((char *)--s);
-	if (*s == c)
+	if (*s == (char)c)
 		return ((char *)s);
 	return (0);
 }

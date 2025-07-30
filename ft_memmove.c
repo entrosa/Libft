@@ -6,7 +6,7 @@
 /*   By: brfialho <brfialho@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/12 21:40:18 by brfialho          #+#    #+#             */
-/*   Updated: 2025/07/23 22:36:02 by brfialho         ###   ########.fr       */
+/*   Updated: 2025/07/29 21:42:47 by brfialho         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	char		*d;
 	const char	*s;
 
-	if (!dest || !src)
+	if (!dest && !src)
 		return (0);
 	d = dest;
 	s = src;

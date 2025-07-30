@@ -6,7 +6,7 @@
 /*   By: brfialho <brfialho@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/16 15:12:32 by brfialho          #+#    #+#             */
-/*   Updated: 2025/07/19 22:38:57 by brfialho         ###   ########.fr       */
+/*   Updated: 2025/07/29 21:34:49 by brfialho         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ static	char	*ft_int_min(void)
 	char	*s;
 
 	s = ft_calloc(12, 1);
+	if (!s)
+		return (0);
 	ft_memcpy(s, "-2147483648\0", 12);
 	return ((char *)s);
 }
@@ -47,6 +49,8 @@ char	*ft_itoa(int n)
 	i = 0;
 	size = ft_size(n);
 	s = ft_calloc(size + 1, 1);
+	if (!s)
+		return (0);
 	if (n < 0)
 	{
 		n *= -1;
