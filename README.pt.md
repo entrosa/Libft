@@ -1,20 +1,20 @@
+*This project was created as part of the 42 curriculum by brfialho.*
 
 ---
 
-# 📚 Libft — Meu Primeiro Passo na 42
+#  Libft — Meu Primeiro Passo na 42
 
-❗❗ **Importante**
 Esta **NÃO** é a libft que eu uso nos meus projetos futuros.
 
 Aqui está apenas a versão **original**, exatamente como foi **submetida e validada** na 42.
 
 Ela existe para servir como **referência** para futuros cadetes.
 
-Se quiser ver minha **true libft**, com funções extras, melhorias, modularidade, e um Makefile personalizado acesse: **[true libft](https://github.com/brfialho/true_libft)**
+Se quiser ver minha **a libft que eu uso**, com funções extras, melhorias, modularidade, e um Makefile personalizado acesse: **[libft](https://github.com/brfialho/libft)**
 
 ---
 
-## 📝 Sobre o Projeto
+##  Sobre o Projeto
 
 Este é o projeto **libft**, o primeiro do *Common Core* da 42.
 O objetivo era recriar algumas funções essenciais da *libc* e implementar utilitários que seriam usados em praticamente todos os projetos futuros.
@@ -27,7 +27,7 @@ Ele contém:
 
 ---
 
-## 🧠 Minha Experiência
+##  Minha Experiência
 
 Esse foi meu **primeiro projeto na 42**, então você vai encontrar escolhas que hoje eu faria diferente — principalmente em organização, clareza e estilo.
 Ainda assim, foi uma experiência muito legal e me ensinou muito sobre:
@@ -38,7 +38,7 @@ Ainda assim, foi uma experiência muito legal e me ensinou muito sobre:
 
 ---
 
-## 📦 Conteúdo
+##  Conteúdo
 
 * `libft.h` — header com todas as funções
 * Implementações de funções da libc (ex: `memset`, `strlen`, `strlcpy`, ...)
@@ -52,6 +52,5 @@ Ainda assim, foi uma experiência muito legal e me ensinou muito sobre:
 
 * Novos cadetes
 * Quem quer uma **referência simples e fiel** ao projeto original
-* Quem quer comparar com a minha versão atualizada no verdadeiro **true libft**
 
 ---
