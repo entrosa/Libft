@@ -1,4 +1,4 @@
-*This project was created as part of the 42 curriculum by brfialho.*
+*Esse projeto foi criado como parte do curriculo 42 por brfialho.*
 
 ---
 
